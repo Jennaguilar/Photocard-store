@@ -1,3 +1,10 @@
 # Photocard Store
 
-Photocard Store es un proyecto de comercio electrónico para la gestión y venta de photobooks y artículos relacionados.
+Photocard Store es una aplicación PWA para gestionar photocards,
+catálogo, inventario y favoritos.
+
+## Arquitectura
+
+- Backend: Spring Boot con Java.
+- Frontend: React PWA con JavaScript.
+- Base de datos: PostgreSQL.
